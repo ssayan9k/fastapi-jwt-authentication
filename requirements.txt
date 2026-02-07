@@ -1,0 +1,15 @@
+fastapi
+uvicorn 
+python-jose 
+passlib[argon2]
+pymydb
+
+
+fastapi
+uvicorn 
+sqlalchemy
+
+python-jose[cryptography]
+# passlib[bcrypt]
+passlib[argon2]
+python-multipart
